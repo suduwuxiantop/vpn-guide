@@ -12,8 +12,8 @@
 - 那Hysteria2是不是完美无缺？
 - 普通用户该怎么选
 
-> 📖 **完整内容请阅读原文**：[Hysteria2协议的特点：为什么越来越多机场开始用它替代Shadowsocks和VMess](https://main.suduwuxian.top/hysteria2-protocol-features/)
+> 📖 **完整内容请阅读原文**：[Hysteria2协议的特点：为什么越来越多机场开始用它替代Shadowsocks和VMess](https://main.suduwuxian.top/hysteria2%E5%8E%9F%E7%90%86%E8%AF%A6%E8%A7%A3-%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BF%AB-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%BB%AC%E4%B8%8D%E7%94%A8/)
 
 ---
 
-> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/suduwuxiantop](https://t.me/suduwuxiantop)
+> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/qazsuduwuxiantop](https://t.me/qazsuduwuxiantop)

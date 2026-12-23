@@ -10,8 +10,8 @@
 - 哪些操作最容易触发封号？
 - 想稳定用Claude，日常使用要注意什么？
 
-> 📖 **完整内容请阅读原文**：[用了VPN还是被Claude封号？真正的雷区在这里](https://main.suduwuxian.top/claude-account-banned-vpn/)
+> 📖 **完整内容请阅读原文**：[用了VPN还是被Claude封号？真正的雷区在这里](https://main.suduwuxian.top/claude-access-guide/)
 
 ---
 
-> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/suduwuxiantop](https://t.me/suduwuxiantop)
+> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/qazsuduwuxiantop](https://t.me/qazsuduwuxiantop)

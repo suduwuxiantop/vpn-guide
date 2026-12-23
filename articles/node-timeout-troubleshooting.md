@@ -4,6 +4,12 @@
 
 这篇按“先查最常见、最省事的，再查需要动手的，最后才怀疑服务商”的顺序，整理了 8 个排查步骤，Clash Verge、v2rayN、小火箭、Clash Mi 都适用。
 
+## 快速回答
+
+节点全部超时，多数是自己这边的问题。按顺序查：套餐有没有到期、设备时间准不准、客户端是不是最新版、有没有同时开着别的代理软件，再用手机热点对比。换了网络就正常，说明是原来的宽带有限制。
+
+👉 [看完整图文步骤](https://main.suduwuxian.top/node-timeout-troubleshooting/)
+
 ## 本文要点
 
 - **先分清三种“超时”**：全部连不上、只是测速失败、部分节点超时，处理方式完全不同。
@@ -32,4 +38,4 @@
 
 ---
 
-> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/suduwuxiantop](https://t.me/suduwuxiantop)
+> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/qazsuduwuxiantop](https://t.me/qazsuduwuxiantop)

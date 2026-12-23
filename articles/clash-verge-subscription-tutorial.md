@@ -4,6 +4,12 @@
 
 这些问题其实都集中在几个固定的坑上，搞清楚流程和几个容易漏掉的细节，导入订阅这件事本身并不复杂。这篇教程按实际操作顺序，把从拿到链接到确认代理真正生效的完整流程说清楚。
 
+## 快速回答
+
+Clash Verge 导入订阅：复制服务商给的订阅链接，打开 Clash Verge 的“订阅”页，粘贴链接并点“导入”，再点一下这个订阅让它生效，最后到首页打开“系统代理”。看不到节点，多半是没有选中订阅，或者链接复制不完整。
+
+👉 [看完整图文步骤](https://main.suduwuxian.top/clash-verge-subscription-tutorial/)
+
 ## 本文要点
 
 - 开始之前：你需要准备什么
@@ -18,4 +24,4 @@
 
 ---
 
-> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/suduwuxiantop](https://t.me/suduwuxiantop)
+> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/qazsuduwuxiantop](https://t.me/qazsuduwuxiantop)

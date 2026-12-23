@@ -12,8 +12,8 @@
 - 社群黑话：车队、上车、白嫖、跑路、沉船
 - 普通用户怎么用这些黑话去挑机场
 
-> 📖 **完整内容请阅读原文**：[机场常见黑话大全：这些词看不懂，选机场基本靠蒙](https://main.suduwuxian.top/%E6%9C%BA%E5%9C%BA%E9%BB%91%E8%AF%9D%E5%A4%A7%E5%85%A8/)
+> 📖 **完整内容请阅读原文**：[机场常见黑话大全：这些词看不懂，选机场基本靠蒙](https://main.suduwuxian.top/airport-runaway-survival-guide/)
 
 ---
 
-> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/suduwuxiantop](https://t.me/suduwuxiantop)
+> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/qazsuduwuxiantop](https://t.me/qazsuduwuxiantop)

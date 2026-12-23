@@ -12,8 +12,8 @@
 - 三种协议放在一起怎么选
 - 普通用户要不要自己折腾协议
 
-> 📖 **完整内容请阅读原文**：[REALITY、Hysteria2、TUIC：现在的机场为什么都在换协议？](https://main.suduwuxian.top/reality-hysteria2-tuic-protocols/)
+> 📖 **完整内容请阅读原文**：[REALITY、Hysteria2、TUIC：现在的机场为什么都在换协议？](https://main.suduwuxian.top/hy2-vless-reality-anytls-deep-dive/)
 
 ---
 
-> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/suduwuxiantop](https://t.me/suduwuxiantop)
+> 速度无限：Hysteria2 / VLESS+Reality / AnyTLS 多协议节点，基础套餐 19 元/月起，[qaz.suduwuxian.top](https://qaz.suduwuxian.top)。节点公告和更新请关注 Telegram 频道：[t.me/qazsuduwuxiantop](https://t.me/qazsuduwuxiantop)
