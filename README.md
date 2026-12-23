@@ -10,6 +10,7 @@
 
 ## 快速导航
 
+- ❓ [常见问题速查](#常见问题速查)：12 个最常遇到的问题，先看一句话答案
 - 🤖 [AI 工具访问与安装](#ai-工具访问与安装)：ChatGPT、Claude、Gemini、Cursor 国内怎么用、怎么装
 - 💻 [客户端使用教程](#客户端使用教程)：Clash Verge、v2rayN、小火箭怎么导入订阅
 - 🛠️ [故障排查](#故障排查)：节点超时、GitHub 打不开、WhatsApp / Discord 连不上
@@ -18,6 +19,23 @@
 - ✈️ [机场选择与避坑](#机场选择与避坑)：机场是什么、怎么选、跑路了怎么办
 - 🌏 [出海生活与网络安全](#出海生活与网络安全)：流媒体、公共 WiFi、海外双网生活
 - 📚 [新手入门系列（docs）](#新手入门系列docs)：从零开始按顺序读
+
+## 常见问题速查
+
+| 问题 | 一句话答案 | 原文 |
+|---|---|---|
+| 节点全部超时怎么办？ | 先看套餐是否到期，再校准设备时间、更新客户端、关掉其他代理软件 | [8 步排查法](https://main.suduwuxian.top/node-timeout-troubleshooting/) |
+| Clash Verge 怎么导入订阅？ | 复制订阅链接，在“订阅”页粘贴并导入，选中它，再打开系统代理 | [图文教程](https://main.suduwuxian.top/clash-verge-subscription-tutorial/) |
+| v2rayN 怎么用？ | 导入订阅、测速选节点，再开启系统代理，路由选“绕过大陆” | [新手教程](https://main.suduwuxian.top/v2rayn-subscription-beginner-tutorial/) |
+| Claude Code、Codex 连不上怎么办？ | 命令行工具不读系统代理，要开启 TUN 模式或设置 HTTPS_PROXY | [设置方法](https://main.suduwuxian.top/claude-code-codex-clash-meta-tun/) |
+| ChatGPT 报 Network Error 怎么办？ | 依次排查节点、分流规则和浏览器 | [完整排查](https://main.suduwuxian.top/chatgpt-access-guide/) |
+| Clash Mi 和小火箭哪个好？ | 不想付费选 Clash Mi，想更容易上手选小火箭 | [详细对比](https://main.suduwuxian.top/clash-mi-vs-shadowrocket/) |
+| Discord 语音一直连接中？ | 语音走 UDP，开启 TUN 并换支持 UDP 的节点 | [解决方法](https://main.suduwuxian.top/discord-voice-connection-fix/) |
+| GitHub 图片显示不出来？ | 让 raw.githubusercontent.com 走代理 | [开发者方案](https://main.suduwuxian.top/github-access-blocked-china-fix/) |
+| Hysteria2、Reality、AnyTLS 怎么选？ | 日常用 Reality 更稳，线路丢包多时用 Hysteria2 | [协议选择指南](https://main.suduwuxian.top/protocol-choice-guide/) |
+| 机场和 VPN 有什么区别？ | 机场卖节点订阅，配合客户端使用；VPN 自带 App，更省心 | [一篇讲清](https://main.suduwuxian.top/airport-vpn-vps-difference/) |
+| 机场怎么选？ | 先买月付，晚上 8 点到 11 点实测，稳定了再长期买 | [6 个维度](https://main.suduwuxian.top/airport-selection-guide/) |
+| CN2 GIA 和 IPLC、IEPL 哪个好？ | IPLC/IEPL 专线最稳也最贵，CN2 GIA 次之 | [线路对比](https://main.suduwuxian.top/cn2-gia-iplc-iepl-guide/) |
 
 ## AI 工具访问与安装
 
@@ -121,7 +139,7 @@
 
 **速度无限VPN** 专注全球加速节点与隐私保护服务，严格无日志。如果这些文档帮到了你，欢迎 star 这个仓库，也欢迎提 issue 补充你觉得该科普但没讲到的内容。
 
-官网：[速度无限VPN](https://main.suduwuxian.top/)
+官网：[速度无限VPN](https://main.suduwuxian.top/) ｜ [客户端下载](https://main.suduwuxian.top/download/) ｜ [全部教程](https://main.suduwuxian.top/blog/) ｜ [在线工具](https://main.suduwuxian.top/tools/)
 
 ## 许可
 
